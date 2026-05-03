@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quản lý tài khoản admin | Huy Test Home</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-admin-page>
+  <header class="site-header">
+    <a class="brand" href="admin-dashboard.html"><span class="brand-mark">H</span><span>Huy Test Admin</span></a>
+    <nav class="main-nav" aria-label="Menu quản trị">
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="leads.html">Lead</a>
+      <a href="admin.html">CMS</a>
+      <button class="btn btn-secondary" type="button" data-admin-logout>Đăng xuất</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <p class="eyebrow">Hidden Admin URL</p>
+      <h1>Quản lý tài khoản admin</h1>
+      <p>Trang này không được đặt trong menu public. Admin hiện tại: <strong id="currentAdmin">admin</strong>.</p>
+    </section>
+
+    <section class="section admin-layout">
+      <form class="contact-form" id="adminUserForm">
+        <h2>Thêm admin mới</h2>
+        <label>Tài khoản <input name="username" required placeholder="vd: huy_admin"></label>
+        <label>Mật khẩu <input name="password" type="password" required placeholder="Tối thiểu 6 ký tự"></label>
+        <button class="btn btn-primary" type="submit">Tạo tài khoản</button>
+        <p class="form-status" id="adminUserStatus" role="status"></p>
+      </form>
+
+      <div class="cms-table-wrap">
+        <table class="cms-table">
+          <caption>Danh sách tài khoản admin</caption>
+          <thead>
+            <tr>
+              <th>Tài khoản</th>
+              <th>Ngày tạo</th>
+              <th>Trạng thái</th>
+              <th>Thao tác</th>
+            </tr>
+          </thead>
+          <tbody id="adminUserRows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

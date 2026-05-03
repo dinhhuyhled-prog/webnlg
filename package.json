@@ -1,0 +1,12 @@
+{
+  "name": "huy-test-home",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website Huy Test Home with a small Node.js backend for contact leads.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

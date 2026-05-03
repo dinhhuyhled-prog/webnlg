@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lead khách hàng | Huy Test Home</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-admin-page>
+  <header class="site-header">
+    <a class="brand" href="admin-dashboard.html"><span class="brand-mark">H</span><span>Huy Test Admin</span></a>
+    <nav class="main-nav" aria-label="Menu quản trị">
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="leads.html" aria-current="page">Lead</a>
+      <a href="admin.html">CMS</a>
+      <button class="btn btn-secondary" type="button" data-admin-logout>Đăng xuất</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <p class="eyebrow">Admin</p>
+      <h1>Khách hàng đã gửi thông tin</h1>
+      <p>Đang đăng nhập: <strong id="currentAdmin">admin</strong>.</p>
+    </section>
+
+    <section class="section">
+      <div class="lead-panel" id="leadPanel">
+        <div class="lead-toolbar">
+          <div class="lead-stat"><strong id="leadCount">0</strong><span>Tổng lead</span></div>
+          <div class="lead-stat"><strong id="latestLead">Chưa có</strong><span>Lead mới nhất</span></div>
+          <div class="lead-actions">
+            <button class="btn btn-secondary" id="exportLeads" type="button">Xuất CSV</button>
+            <button class="btn btn-secondary" id="clearLeads" type="button">Xóa tất cả</button>
+          </div>
+        </div>
+
+        <div class="cms-table-wrap">
+          <table class="cms-table lead-table">
+            <caption>Danh sách khách hàng liên hệ</caption>
+            <thead>
+              <tr>
+                <th>Thời gian</th>
+                <th>Khách hàng</th>
+                <th>Điện thoại</th>
+                <th>Email</th>
+                <th>Nhu cầu</th>
+                <th>Nội dung</th>
+                <th>Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="leadRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

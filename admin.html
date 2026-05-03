@@ -1,0 +1,73 @@
+﻿<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CMS quản trị nội dung | Huy Test Home</title>
+  <meta name="description" content="Trang CMS demo quản trị sản phẩm, dự án, tin tức và trạng thái xuất bản.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-admin-page>
+  <header class="site-header">
+    <a class="brand" href="admin-dashboard.html"><span class="brand-mark">H</span><span>Huy Test Admin</span></a>
+    <nav class="main-nav" aria-label="Menu quản trị">
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="leads.html">Lead</a>
+      <a href="admin.html" aria-current="page">CMS</a>
+      <button class="btn btn-secondary" type="button" data-admin-logout>Đăng xuất</button>
+    </nav>
+  </header>
+  <main>
+    <section class="page-title">
+      <p class="eyebrow">CMS Demo</p>
+      <h1>Quản trị sản phẩm và dự án</h1>
+      <p>Đang đăng nhập: <strong id="currentAdmin">admin</strong>. Thêm mẫu nhà, dự án bàn giao hoặc tin tức.</p>
+    </section>
+    <section class="section admin-layout">
+      <form class="contact-form" id="cmsForm">
+        <label>Tiêu đề <input name="title" required placeholder="Nhà lắp ghép 75m2 tại Thái Nguyên"></label>
+        <label>Danh mục
+          <select name="category">
+            <option>Sản phẩm</option>
+            <option>Dự án thực tế</option>
+            <option>Tin tức</option>
+            <option>Chính sách</option>
+          </select>
+        </label>
+        <label>Trạng thái
+          <select name="status">
+            <option>Đã xuất bản</option>
+            <option>Bản nháp</option>
+          </select>
+        </label>
+        <label>Mô tả ngắn <textarea name="summary" rows="4" placeholder="Diện tích, công năng, thời gian thi công..."></textarea></label>
+        <button class="btn btn-primary" type="submit">Lưu nội dung</button>
+        <p class="form-status" id="cmsStatus" role="status"></p>
+      </form>
+      <div class="cms-table-wrap">
+        <table class="cms-table">
+          <caption>Nội dung hiện có</caption>
+          <thead>
+            <tr>
+              <th>Tiêu đề</th>
+              <th>Danh mục</th>
+              <th>Trạng thái</th>
+              <th>Thao tác</th>
+            </tr>
+          </thead>
+          <tbody id="cmsRows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div><h2>Huy Test Home</h2><p>CMS demo cho thấy hướng nâng cấp quản trị nội dung.</p></div>
+    <div><h3>Quản trị</h3><a href="admin-dashboard.html">Dashboard</a><a href="leads.html">Lead</a></div>
+    <div><h3>Bảo mật</h3><p>Trang quản trị thật cần đăng nhập, phân quyền và HTTPS.</p></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
